@@ -14,6 +14,7 @@ def main():
     vehicle_dict = {}  # Dictionary to store lowest City MPG models per Make
     next(file)  # Skips header
 
+    print("Function Main Ran Successfully!");           #echo of main process before code actually operate
     for line in file:                                   #runs through each line of csv
         data = line.strip().split(',')                  #creates a new list for each line
         make = data[46].upper()                                 #each index is where the respective information will be found in each list
